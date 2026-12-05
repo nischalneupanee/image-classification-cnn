@@ -1,0 +1,19 @@
+# Core Deep Learning (select the appropriate PyTorch/Torchvision build for your CPU or CUDA setup at https://pytorch.org/get-started/locally/)
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Data & Numerical Computing
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+pillow>=10.0.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Web Application
+streamlit>=1.35.0
+
+# Testing
+pytest>=8.0.0
